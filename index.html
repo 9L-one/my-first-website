@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>我的第一个网页</title>
+    <style>
+      body {
+        font-family: 微软雅黑;
+        background-color: #E8F4FD;
+        text-align: center;
+        padding: 50px;
+      }
+      h1 {
+        color: #FF6B6B;
+      }
+      h2 {
+        color: #6B9FFF;
+      }
+      p {
+        color: #333333;
+      }
+      img {
+        box-shadow: 0px 8px 30px rgba(0,0,0,0.5);
+      }
+      ul {
+  list-style: none;
+  padding: 0;
+}
+li {
+  background-color: #E8F8E8;
+  margin: 10px auto;
+  padding: 10px;
+  width: 300px;
+  border-radius: 10px;
+  box-shadow: 0px 4px 10px rgba(0,0,0,0.1);
+}nav {
+  background-color: #ffffff;
+  padding: 15px;
+  border-radius: 10px;
+  margin-bottom: 30px;
+  box-shadow: 0px 4px 10px rgba(0,0,0,0.1);
+}
+nav a {
+  margin: 0 15px;
+  text-decoration: none;
+  color: #6B9FFF;
+  font-size: 16px;
+}
+nav a:hover {
+  color: #FF6B6B;
+}
+footer {
+  margin-top: 50px;
+  color: #999999;
+  font-size: 14px;
+}
+    </style>
+  </head>
+  <body>
+    <nav>
+  <a href="#">首页</a>
+  <a href="#">关于我</a>
+  <a href="#">作品集</a>
+  <a href="#">联系我</a>
+</nav>
+    <h1>你好，世界！</h1>
+    <p>我是苏韩，这是我写的第一个网页。希望大家喜欢</p>
+    <img src="30.png" width="200" style="border-radius: 20px;">
+    <h2>我的爱好</h2>
+<ul>
+  <li>美食、旅游</li>
+  <li>我是一个演员</li>
+  <li>养了一只布偶猫</li>
+</ul>
+    <button onclick="alert('你好！我是9L！')">点击我！</button>
+<a href="https://www.baidu.com">点击去百度</a>
+<h2>联系我</h2>
+<input type="text" placeholder="输入你的名字">
+<button onclick="sayHello()">打招呼</button>
+
+<script>
+function sayHello() {
+  var name = document.querySelector('input').value;
+  alert('你好，' + name + '！');
+}
+</script>
+<footer>
+  <p>© 2026 9L 版权所有</p>
+</footer>
+  </body>
+</html>
